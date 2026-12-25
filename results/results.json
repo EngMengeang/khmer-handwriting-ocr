@@ -1,0 +1,29 @@
+{
+  "alpha": 0.5,
+  "beta": 2.0,
+  "val": {
+    "CRNN greedy": {
+      "CER": 0.08651439299123904,
+      "WER": 0.2838905775075988,
+      "CER khmer": 0.08585304715650947,
+      "CER latin": null,
+      "CER mixed": null
+    },
+    "CRNN + beam search": {
+      "CER": 0.06648936170212766,
+      "WER": 0.19939209726443768,
+      "CER khmer": 0.06595644681184396,
+      "CER latin": null,
+      "CER mixed": null
+    }
+  },
+  "test": {
+    "our final model": {
+      "CER": 0.05964131794800501,
+      "WER": 0.20655737704918034,
+      "CER khmer": 0.06022743226168749,
+      "CER latin": null,
+      "CER mixed": 0.0
+    }
+  }
+}
